@@ -28,4 +28,4 @@ Whether you are a music producer, gamer, or power user requiring a responsive sy
 Ready to fix your latency issues and eliminate audio crackles? 
 
 Head over to the [Releases](../../releases) page to download the latest version of LatencyMon-DPC-Latency-Fixer.
-                                                   
+                                                    
